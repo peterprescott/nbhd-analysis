@@ -10,7 +10,7 @@ ENV NB_GID=1001
 RUN jupyter labextension install @axlair/jupyterlab_vim \
      && jupyter labextension enable @axlair/jupyterlab_vim
 
-RUN pip install git+https://github.com/peterprescott/nbhd
+RUN pip install git+https://github.com/peterprescott/archive-nbhd-2021
 
 
 # run jupyter lab
